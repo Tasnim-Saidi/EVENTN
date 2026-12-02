@@ -1,0 +1,68 @@
+// Configuration reprise telle quelle du design Stitch (Kinetic Neon Avant-Garde)
+/** @type {import('tailwindcss').Config} */
+export default {
+  darkMode: 'class',
+  content: ['./index.html', './src/**/*.{js,jsx}'],
+  theme: {
+    extend: {
+      colors: {
+        'inverse-on-surface': '#322d42', 'outline-variant': '#574048', secondary: '#d2bbff',
+        'surface-bright': '#3b364b', surface: '#151024', 'primary-container': '#f751a1',
+        'on-secondary-fixed': '#25005a', 'on-error-container': '#ffdad6', 'surface-container-low': '#1d192c',
+        'secondary-fixed': '#eaddff', 'on-error': '#690005', 'on-secondary': '#3f008e', background: '#151024',
+        'on-tertiary-fixed': '#001f26', 'on-primary-fixed-variant': '#8c0053', 'on-surface-variant': '#debec8',
+        'error-container': '#93000a', 'surface-container-high': '#2b273c', 'on-secondary-container': '#c9aeff',
+        'on-tertiary-container': '#002f38', 'tertiary-fixed': '#acedff', 'inverse-primary': '#b4136d',
+        'on-tertiary-fixed-variant': '#004e5c', 'on-primary-container': '#570032', 'surface-tint': '#ffb0cd',
+        'surface-container-highest': '#363247', 'tertiary-container': '#009eb9', 'on-surface': '#e7defa',
+        'on-background': '#e7defa', 'secondary-fixed-dim': '#d2bbff', 'secondary-container': '#6001d1',
+        outline: '#a68992', 'inverse-surface': '#e7defa', tertiary: '#4cd7f6', 'surface-variant': '#363247',
+        'surface-dim': '#151024', 'primary-fixed': '#ffd9e4', primary: '#ffb0cd',
+        'surface-container-lowest': '#0f0b1e', 'on-secondary-fixed-variant': '#5a00c6',
+        'tertiary-fixed-dim': '#4cd7f6', 'on-primary-fixed': '#3e0022', error: '#ffb4ab',
+        'on-primary': '#640039', 'on-tertiary': '#003640', 'primary-fixed-dim': '#ffb0cd',
+        'surface-container': '#211d31',
+      },
+      borderRadius: { DEFAULT: '0.75rem', md: '0.875rem', lg: '1rem', xl: '1.5rem', '2xl': '1.75rem', '3xl': '2.25rem', full: '9999px' },
+      keyframes: {
+        blob1: { '0%,100%': { transform: 'translate(0,0) scale(1)' }, '50%': { transform: 'translate(8vw,6vh) scale(1.15)' } },
+        blob2: { '0%,100%': { transform: 'translate(0,0) scale(1)' }, '50%': { transform: 'translate(-9vw,8vh) scale(1.2)' } },
+        blob3: { '0%,100%': { transform: 'translate(0,0) scale(1.1)' }, '50%': { transform: 'translate(6vw,-8vh) scale(0.9)' } },
+        gradientShift: { '0%,100%': { backgroundPosition: '0% 50%' }, '50%': { backgroundPosition: '100% 50%' } },
+        floaty: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-8px)' } },
+        fadeUp: { from: { opacity: '0', transform: 'translateY(24px)' }, to: { opacity: '1', transform: 'translateY(0)' } },
+      },
+      animation: {
+        blob1: 'blob1 18s ease-in-out infinite', blob2: 'blob2 22s ease-in-out infinite', blob3: 'blob3 26s ease-in-out infinite',
+        gradient: 'gradientShift 6s ease infinite', floaty: 'floaty 4s ease-in-out infinite', 'fade-up': 'fadeUp .7s ease-out both',
+      },
+      spacing: {
+        gutter: '1.5rem', margin: '2rem', 'gutter-sm': '1rem', 'space-lg': '1.5rem', 'space-xs': '0.25rem',
+        'space-sm': '0.5rem', 'margin-sm': '1rem', 'space-md': '1rem', 'space-xl': '2.5rem',
+      },
+      fontFamily: {
+        'headline-lg': ['Bricolage Grotesque', 'sans-serif'], 'headline-sm': ['Bricolage Grotesque', 'sans-serif'], 'title-md': ['Bricolage Grotesque', 'sans-serif'], 'body-md': ['Plus Jakarta Sans', 'sans-serif'],
+        'label-md': ['Plus Jakarta Sans', 'sans-serif'], 'body-lg': ['Plus Jakarta Sans', 'sans-serif'], 'headline-xl': ['Bricolage Grotesque', 'sans-serif'], 'label-sm': ['Plus Jakarta Sans', 'sans-serif'],
+        'headline-lg-mobile': ['Bricolage Grotesque', 'sans-serif'], 'headline-xl-mobile': ['Bricolage Grotesque', 'sans-serif'], 'label-lg': ['Plus Jakarta Sans', 'sans-serif'],
+        'body-sm': ['Plus Jakarta Sans', 'sans-serif'], 'headline-md': ['Bricolage Grotesque', 'sans-serif'], headline: ['Bricolage Grotesque', 'sans-serif'], display: ['Bricolage Grotesque', 'sans-serif'],
+        body: ['Plus Jakarta Sans', 'sans-serif'], label: ['Plus Jakarta Sans', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.01em', fontWeight: '600' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.04em', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '400' }],
+        'headline-xl': ['56px', { lineHeight: '64px', letterSpacing: '-0.03em', fontWeight: '800' }],
+        'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '0.08em', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'headline-xl-mobile': ['36px', { lineHeight: '44px', letterSpacing: '-0.02em', fontWeight: '800' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.05em', fontWeight: '700' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.01em', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.01em', fontWeight: '700' }],
+      },
+    },
+  },
+  plugins: [],
+};
